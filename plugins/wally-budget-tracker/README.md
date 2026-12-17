@@ -22,7 +22,9 @@ Drive; the connector can't see your other files.
 ## What the plugin contains
 
 - One remote MCP server, `https://mcp.watch-my-wallet.com/mcp`, declared in `.mcp.json`.
-- One skill with tips for Claude on how to use the server's tools.
+- One skill with tips for Claude on how to use the server's tools, and a guide to the Wally app
+  (`skills/wally/references/`) so Claude can answer questions about it: what Wally can and can't do,
+  where each setting is, and what to do when sync or bank import doesn't work.
 
 The plugin runs no local code: no hooks, scripts or commands. Claude Code connects only to
 `https://mcp.watch-my-wallet.com/mcp`, and only when Claude calls one of its tools.
@@ -38,6 +40,8 @@ payments or connects to bank accounts.
 - "How much did I spend on food in September?"
 - "I transferred 200 from my card to savings"
 - "The taxi yesterday was 15, not 12"
+- "Can Wally sync my iPhone and my partner's Android?"
+- "Why didn't my bank purchase show up in Wally?"
 
 ## Privacy
 

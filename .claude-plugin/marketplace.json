@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Wally: Budget Tracker for Claude Code: ask about your spending and add records from the terminal.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "wally-budget-tracker",
       "source": "./plugins/wally-budget-tracker",
       "description": "Ask about your spending and add expenses, income and transfers to Wally: Budget Tracker.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productivity",
       "homepage": "https://www.watch-my-wallet.com/connect-ai.html"
     }
