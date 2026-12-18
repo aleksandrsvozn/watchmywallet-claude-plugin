@@ -43,7 +43,7 @@ The bottom bar has icons only: **Home** (the period's balance, category ring and
 | Budgets with alerts? | Yes: weekly, monthly, yearly or custom dates, for all spending or one category, all wallets or one; alerts at 80 % and 100 % | money.md |
 | Budget rollover, income budgets, payday-based months? | No | money.md |
 | Recurring payments? | Yes; added on their day when the app is opened. No reminder before a payment is due | money.md |
-| Skip one recurring payment? | No skip action: end the repeat, or edit it. See money.md for what deleting a payment does | money.md |
+| Skip one recurring payment? | Delete that payment: the repeat goes on. In 3.5 and earlier the latest payment, once deleted, comes back; fixed in 3.6 | money.md |
 | Debts and loans? | Yes: I owe / Owed to me, payments, what's left. No interest or due-date reminders | money.md |
 | Subcategories? | Yes, two levels; 583 icons, 65 colours | money.md |
 | Split one payment across categories, tags, receipt photos, location? | No | records.md |

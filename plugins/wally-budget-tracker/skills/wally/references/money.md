@@ -128,7 +128,7 @@ Transfers can repeat too (pick a transfer category, then Repeatable).
 - A repeat shows "Stopped" (and makes no payments) when its wallet is deleted, its amount is 0 or invalid, or it has no remaining payments of its own. It is not deleted; it restarts if the wallet comes back (e.g. by sync).
 - If the repeat's category is deleted, new payments go to "Uncategorized". If its profile is deleted, they go to the active profile.
 - A repeat that pays a debt stops by itself once the debt is paid off, or when the debt is deleted.
-- Skipping one payment isn't supported. If you delete the **most recent** payment of a repeat that is still running, Wally adds it back the next time it runs repeats; an earlier payment stays deleted. To stop payments, set an **End** date or delete the repeat in **Settings** → **Repeatable records**.
+- To skip one payment (this month's rent, say), delete that payment: from version 3.6 the repeat goes on and makes the next one on its day, and the deleted one doesn't come back, on other phones either. In version 3.5 and earlier, a deleted **most recent** payment of a repeat that is still running comes back the next time the app adds repeats; updating Wally fixes it. To stop payments, set an **End** date or delete the repeat in **Settings** → **Repeatable records**.
 
 ### Limits
 - Interval 1–99 in the form.

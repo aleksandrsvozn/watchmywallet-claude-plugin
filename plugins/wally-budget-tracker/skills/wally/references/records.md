@@ -324,7 +324,7 @@ Records can also be opened from budget and debt screens.
 - There's **no Undo** and no trash or "recently deleted" in the app.
 - Technically the record is soft-deleted and synced, so it disappears on all your phones.
 - A transfer is deleted with both halves.
-- Deleting one payment of a repeat doesn't stop the repeat. Skipping one payment isn't supported. If you delete the **most recent** payment of a repeat that is still running, Wally adds it back the next time it runs repeats; an earlier payment stays deleted. To stop payments, set an **End** date or delete the repeat in **Settings** → **Repeatable records**. When all of a repeat's records are deleted, it stops creating new ones.
+- Deleting one payment of a repeat skips that payment and doesn't stop the repeat: the next one still comes on its day, and from version 3.6 the deleted one doesn't come back, on other phones either. In version 3.5 and earlier, a deleted **most recent** payment of a repeat that is still running comes back the next time the app adds repeats; updating Wally fixes it. To stop payments, set an **End** date or delete the repeat in **Settings** → **Repeatable records**. When all of a repeat's records are deleted, it stops creating new ones.
 
 
 ---
